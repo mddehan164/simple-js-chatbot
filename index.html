@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Technology Services</title>
+    <link rel="stylesheet" href="./src/styles/style.css" />
+    <link rel="stylesheet" href="./src/styles/chat.css" />
+  </head>
+  <body>
+    <div class="bg-border">
+      <img src="./src//assets/border-bg.webp" alt="border" />
+    </div>
+    <header>
+      <div class="logo">
+        <div
+          style="
+            width: 30px;
+            height: 30px;
+            border-radius: 8px;
+            background: linear-gradient(45deg, #1500ff, #00ffe7);
+          "
+        ></div>
+        LOGO
+      </div>
+
+      <nav>
+        <ul>
+          <li class="nav-items">Home</li>
+          <li class="nav-items">Chat</li>
+          <li class="nav-items">About us</li>
+          <li class="btn-sign">Sign In</li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-left">
+        <h1>Smart Technology<br />Services</h1>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+          eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        </p>
+        <button class="learn-btn">LEARN MORE</button>
+      </div>
+
+      <div class="hero-right">
+        <img
+          src="./src//assets/bot.webp"
+          alt="Robot Illustration"
+          class="robot-img"
+        />
+      </div>
+    </section>
+
+    <section class="chat">
+      <div class="chat-bg">
+        <div class="cross">
+          <i class="fa-utility-fill fa-semibold fa-xmark"></i>
+        </div>
+        <h1>Chat With Robot</h1>
+      </div>
+    </section>
+
+    <script type="module">
+      // TypeScript-like JS
+      const btn = document.querySelector(".learn-btn");
+      btn.addEventListener("click", () => {
+        alert("Learn More Clicked");
+      });
+    </script>
+  </body>
+</html>
