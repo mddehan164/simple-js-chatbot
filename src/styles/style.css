@@ -11,13 +11,45 @@
   --dark: #1a1a4a;
 }
 
+/* global css */
+.vanish {
+  transform: translateX(100vw);
+  opacity: 0;
+}
+
+.show {
+  display: initial;
+}
+.d-flex {
+  display: flex;
+  gap: 15px;
+  align-items: end;
+  padding-bottom: 15px;
+}
+.center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.reverse {
+  flex-flow: row-reverse;
+}
+.opacity-0 {
+  opacity: 0;
+}
+
 html,
 body {
   /* background: #0b0b3b; */
   position: relative;
   /* width: 100vw; */
   min-height: 100vh;
-  /* overflow-x: hidden; */
+  overflow-x: hidden;
   scroll-behavior: smooth;
 }
 .bg-border {
@@ -61,6 +93,7 @@ nav ul {
   transition: 0.3s;
   color: var(--pri);
   font-weight: 600;
+  padding: 5px;
 }
 .nav-items:hover {
   opacity: 1;

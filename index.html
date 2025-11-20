@@ -27,7 +27,7 @@
       <nav>
         <ul>
           <li class="nav-items">Home</li>
-          <li class="nav-items">Chat</li>
+          <li class="nav-items" id="chatNav">Chat</li>
           <li class="nav-items">About us</li>
           <li class="btn-sign">Sign In</li>
         </ul>
@@ -53,21 +53,38 @@
       </div>
     </section>
 
-    <section class="chat">
+    <section class="chat vanish" id="chatbox">
       <div class="chat-bg">
-        <div class="cross">
+        <div class="cross" id="cancell">
           <i class="fa-utility-fill fa-semibold fa-xmark"></i>
         </div>
         <h1>Chat With Robot</h1>
+        <div class="chats" id="01">
+          <div class="chat-body" id="bot-chats">
+            <div class="bot d-flex">
+              <img
+                id="bot-icon"
+                src="./src/assets/bot-icons/normal.webp"
+                alt="bot"
+              />
+              <p>Hi!</p>
+            </div>
+          </div>
+
+          <div class="chat-body" id="user-chats">
+            <div class="user d-flex reverse">
+              <img
+                id="user-icon"
+                src="./src/assets/default-user.webp"
+                alt="user"
+              />
+              <p id="user-says">Help me</p>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <script type="module">
-      // TypeScript-like JS
-      const btn = document.querySelector(".learn-btn");
-      btn.addEventListener("click", () => {
-        alert("Learn More Clicked");
-      });
-    </script>
+    <script type="module" src="./output/index.js"></script>
   </body>
 </html>
